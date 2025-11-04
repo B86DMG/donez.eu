@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donează - Donez Eu</title>
+
+    <!-- Stiluri -->
+    <link rel="stylesheet" href="../css/doneaza.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- ---------- HEADER ---------- -->
+    <header>
+      <div class="logo"><i class="fa fa-heart"></i> Donez Eu</div>
+
+      <nav class="nav-links">
+        <a href="/">Acasă</a>
+        <a href="/doneaza" class="active">Donează</a>
+        <a href="#">Campanii Umanitare</a>
+        <a href="#">Help Autism</a>
+        <a href="#">Despre Noi</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <div class="user-social-container">
+        <div class="social-icons">
+          <a href="#"><i class="fa fa-facebook"></i></a>
+          <a href="#"><i class="fa fa-twitter"></i></a>
+          <a href="#"><i class="fa fa-instagram"></i></a>
+        </div>
+
+        <div class="user-dropdown">
+          <span id="username">Marius G. <i class="fa fa-caret-down"></i></span>
+          <div class="dropdown" id="userDropdown">
+            <a href="#">Login</a>
+            <a href="#">Signup</a>
+            <a href="#">Settings</a>
+            <a href="#">Profil</a>
+            <a href="#">Admin</a>
+            <a href="#">Logout</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ---------- MAIN CONTENT ---------- -->
+    <main>
+      <!-- Sidebar filtrare -->
+      <aside class="sidebar">
+        <h3><i class="fa fa-sliders"></i> Filtrează</h3>
+
+        <div class="filter-section">
+          <h4><i class="fa fa-exchange"></i> Tip anunț</h4>
+          <label><input type="radio" name="tip" value="donez" /> Donez</label>
+          <label><input type="radio" name="tip" value="caut" /> Caut</label>
+        </div>
+
+        <div class="filter-section">
+          <h4><i class="fa fa-map-marker"></i> Localitate</h4>
+          <label for="judet">Județ</label>
+          <select id="judet">
+            <option value="">Selectează județul</option>
+            <option value="bucuresti">București</option>
+            <option value="cluj">Cluj</option>
+            <option value="iasi">Iași</option>
+            <option value="constanta">Constanța</option>
+          </select>
+
+          <label for="oras">Oraș</label>
+          <select id="oras">
+            <option value="">Selectează orașul</option>
+            <option value="sector1">Sector 1</option>
+            <option value="sector6">Sector 6</option>
+            <option value="turda">Turda</option>
+            <option value="navodari">Năvodari</option>
+          </select>
+
+          <input type="text" id="search" placeholder="Caută o localitate..." />
+        </div>
+
+        <div class="filter-section">
+          <h4><i class="fa fa-tags"></i> Categorii</h4>
+          <label><input type="checkbox" value="carti" /> Cărți</label>
+          <label><input type="checkbox" value="mobilier" /> Mobilier</label>
+          <label><input type="checkbox" value="haine" /> Haine</label>
+          <label
+            ><input type="checkbox" value="electronice" /> Electronice</label
+          >
+          <label><input type="checkbox" value="jucarii" /> Jucării</label>
+          <label><input type="checkbox" value="alimente" /> Alimente</label>
+        </div>
+
+        <div class="filter-section">
+          <button id="reset-filters" class="btn">
+            <i class="fa fa-refresh"></i> Resetează filtrele
+          </button>
+        </div>
+      </aside>
+
+      <!-- Grid cu carduri -->
+      <section class="card-grid">
+        <!-- CARD 1 -->
+        <div class="card donez">
+          <div class="card-header">
+            <span class="category-text">DONEZ</span>
+          </div>
+
+          <div class="user-info">
+            <span class="username">Maria Popescu</span>
+            <div class="user-stats">
+              <span class="stat oferite" data-tooltip="Anunțuri oferite"
+                >15</span
+              >
+              <span class="stat primite" data-tooltip="Anunțuri primite"
+                >8</span
+              >
+            </div>
+            <div class="rating">★★★★☆</div>
+          </div>
+
+          <div class="card-image">
+            <img src="https://placehold.co/400x200" alt="Imagine donație" />
+          </div>
+
+          <div class="card-icons">
+            <button class="icon-btn">❤️</button>
+            <button class="icon-btn">⚠️</button>
+            <button class="icon-btn">↗️</button>
+          </div>
+
+          <ul class="item-list">
+            <li>10 cărți de povești</li>
+            <li>2 puzzle-uri educative</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="location">București - Sector 3</div>
+            <div class="card-buttons">
+              <button class="btn detalii">Detalii</button>
+              <button class="btn mesaj">Mesaj</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card caut">
+          <div class="card-header">
+            <span class="category-text">CAUT</span>
+          </div>
+
+          <div class="user-info">
+            <span class="username">Andrei Ionescu</span>
+            <div class="user-stats">
+              <span class="stat oferite" data-tooltip="Anunțuri oferite"
+                >7</span
+              >
+              <span class="stat primite" data-tooltip="Anunțuri primite"
+                >12</span
+              >
+            </div>
+            <div class="rating">★★★☆☆</div>
+          </div>
+
+          <div class="card-image">
+            <img src="https://placehold.co/400x200" alt="Imagine donație" />
+          </div>
+
+          <div class="card-icons">
+            <button class="icon-btn">❤️</button>
+            <button class="icon-btn">⚠️</button>
+            <button class="icon-btn">↗️</button>
+          </div>
+
+          <ul class="item-list">
+            <li>Mobilier pentru birou</li>
+            <li>Scaun ergonomic</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="location">Cluj-Napoca</div>
+            <div class="card-buttons">
+              <button class="btn detalii">Detalii</button>
+              <button class="btn mesaj">Mesaj</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card caut">
+          <div class="card-header">
+            <span class="category-text">CAUT</span>
+          </div>
+
+          <div class="user-info">
+            <span class="username">Andrei Ionescu</span>
+            <div class="user-stats">
+              <span class="stat oferite" data-tooltip="Anunțuri oferite"
+                >7</span
+              >
+              <span class="stat primite" data-tooltip="Anunțuri primite"
+                >12</span
+              >
+            </div>
+            <div class="rating">★★★☆☆</div>
+          </div>
+
+          <div class="card-image">
+            <img src="https://placehold.co/400x200" alt="Imagine donație" />
+          </div>
+
+          <div class="card-icons">
+            <button class="icon-btn">❤️</button>
+            <button class="icon-btn">⚠️</button>
+            <button class="icon-btn">↗️</button>
+          </div>
+
+          <ul class="item-list">
+            <li>Mobilier pentru birou</li>
+            <li>Scaun ergonomic</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="location">Cluj-Napoca</div>
+            <div class="card-buttons">
+              <button class="btn detalii">Detalii</button>
+              <button class="btn mesaj">Mesaj</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="card caut">
+          <div class="card-header">
+            <span class="category-text">CAUT</span>
+          </div>
+
+          <div class="user-info">
+            <span class="username">Andrei Ionescu</span>
+            <div class="user-stats">
+              <span class="stat oferite" data-tooltip="Anunțuri oferite"
+                >7</span
+              >
+              <span class="stat primite" data-tooltip="Anunțuri primite"
+                >12</span
+              >
+            </div>
+            <div class="rating">★★★☆☆</div>
+          </div>
+
+          <div class="card-image">
+            <img src="https://placehold.co/400x200" alt="Imagine donație" />
+          </div>
+
+          <div class="card-icons">
+            <button class="icon-btn">❤️</button>
+            <button class="icon-btn">⚠️</button>
+            <button class="icon-btn">↗️</button>
+          </div>
+
+          <ul class="item-list">
+            <li>Mobilier pentru birou</li>
+            <li>Scaun ergonomic</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="location">Cluj-Napoca</div>
+            <div class="card-buttons">
+              <button class="btn detalii">Detalii</button>
+              <button class="btn mesaj">Mesaj</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="card caut">
+          <div class="card-header">
+            <span class="category-text">CAUT</span>
+          </div>
+
+          <div class="user-info">
+            <span class="username">Andrei Ionescu</span>
+            <div class="user-stats">
+              <span class="stat oferite" data-tooltip="Anunțuri oferite"
+                >7</span
+              >
+              <span class="stat primite" data-tooltip="Anunțuri primite"
+                >12</span
+              >
+            </div>
+            <div class="rating">★★★☆☆</div>
+          </div>
+
+          <div class="card-image">
+            <img src="https://placehold.co/400x200" alt="Imagine donație" />
+          </div>
+
+          <div class="card-icons">
+            <button class="icon-btn">❤️</button>
+            <button class="icon-btn">⚠️</button>
+            <button class="icon-btn">↗️</button>
+          </div>
+
+          <ul class="item-list">
+            <li>Mobilier pentru birou</li>
+            <li>Scaun ergonomic</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="location">Cluj-Napoca</div>
+            <div class="card-buttons">
+              <button class="btn detalii">Detalii</button>
+              <button class="btn mesaj">Mesaj</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="card caut">
+          <div class="card-header">
+            <span class="category-text">CAUT</span>
+          </div>
+
+          <div class="user-info">
+            <span class="username">Andrei Ionescu</span>
+            <div class="user-stats">
+              <span class="stat oferite" data-tooltip="Anunțuri oferite"
+                >7</span
+              >
+              <span class="stat primite" data-tooltip="Anunțuri primite"
+                >12</span
+              >
+            </div>
+            <div class="rating">★★★☆☆</div>
+          </div>
+
+          <div class="card-image">
+            <img src="https://placehold.co/400x200" alt="Imagine donație" />
+          </div>
+
+          <div class="card-icons">
+            <button class="icon-btn">❤️</button>
+            <button class="icon-btn">⚠️</button>
+            <button class="icon-btn">↗️</button>
+          </div>
+
+          <ul class="item-list">
+            <li>Mobilier pentru birou</li>
+            <li>Scaun ergonomic</li>
+          </ul>
+
+          <div class="card-footer">
+            <div class="location">Cluj-Napoca</div>
+            <div class="card-buttons">
+              <button class="btn detalii">Detalii</button>
+              <button class="btn mesaj">Mesaj</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ---------- JS ---------- -->
+    <script src="../js/main.js"></script>
+  </body>
+</html>

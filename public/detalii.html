@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Detalii Anunț - Donez Eu</title>
+    <link rel="stylesheet" href="css/detalii.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <!-- VOM FACE UN MODAL -->
+    <!-- <header>
+      <div class="logo"><i class="fa fa-heart"></i> Donez Eu</div>
+      <nav>
+        <a href="index.html">Acasă</a>
+        <a href="doneaza.html">Donează</a>
+      </nav>
+    </header> -->
+
+    <main>
+      <!-- ---------- Galerie Imagini ---------- -->
+      <section class="gallery-container">
+        <div class="gallery">
+          <img src="images/detalii/img1.jpg" alt="Imagine 1" />
+          <img src="images/detalii/img2.jpg" alt="Imagine 2" />
+          <img src="images/detalii/img3.jpg" alt="Imagine 3" />
+          <img src="images/detalii/img4.jpg" alt="Imagine 4" />
+          <img src="images/detalii/img5.jpg" alt="Imagine 5" />
+          <img src="images/detalii/img6.jpg" alt="Imagine 6" />
+        </div>
+      </section>
+
+      <!-- ---------- Detalii Produs ---------- -->
+      <section class="details-container">
+        <div class="details-grid">
+          <!-- ---------- Stânga: detalii produs ---------- -->
+          <div class="details-left">
+            <h2>Detalii Produse</h2>
+            <form id="detaliiForm">
+              <div class="product-options">
+                <label
+                  ><input type="checkbox" name="produs" value="prod1" /> Carte
+                  „Povești”</label
+                >
+                <label
+                  ><input type="checkbox" name="produs" value="prod2" /> Puzzle
+                  educativ</label
+                >
+                <label
+                  ><input type="checkbox" name="produs" value="prod3" /> Jucărie
+                  de pluș</label
+                >
+                <label
+                  ><input type="checkbox" name="produs" value="prod4" /> Set
+                  creioane colorate</label
+                >
+                <label
+                  ><input type="checkbox" name="produs" value="prod5" /> Toate
+                  produsele</label
+                >
+              </div>
+
+              <div class="pickup-options">
+                <h3>Modalitate ridicare</h3>
+                <div class="pickup-location">
+                  <i class="fa fa-map-marker"></i>
+                  <address>București - Sector 6</address>
+                </div>
+                <label>Data: <input type="date" id="pickup-date" /></label>
+                <label>Ora: <input type="time" id="pickup-time" /></label>
+                <label
+                  ><input type="checkbox" id="courier" /> Trimitere prin curier
+                  (plătesc eu)</label
+                >
+              </div>
+
+              <div class="comments-section">
+                <h3>Comentarii</h3>
+                <textarea
+                  id="comment"
+                  placeholder="Lasă un mesaj..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-reserve">Rezervă</button>
+            </form>
+          </div>
+
+          <!-- ---------- Dreapta: detalii utilizator ---------- -->
+          <div class="details-right">
+            <div class="user-info-box">
+              <div class="user-header">
+                <img
+                  src="images/avatar_femeie.jpg"
+                  alt="Avatar Utilizator"
+                  class="user-avatar"
+                />
+                <div class="user-name">Maria Popescu</div>
+              </div>
+
+              <div class="user-stats">
+                <span class="stat" title="Anunțuri oferite">Oferite: 15</span>
+                <span class="stat" title="Anunțuri primite">Primite: 8</span>
+              </div>
+
+              <div class="member-since">
+                Membru din: <span>01/03/2022</span>
+              </div>
+
+              <div class="user-observations">
+                <h4>Observații</h4>
+                <p>
+                  -4 carti cu povesti din seria <br />-Disney Puzzle Cars 30x40
+                  3 <br />-Jucarie Sonic in conditii bune, are cateva mici pete
+                  ani
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ---------- Lightbox ---------- -->
+    <div class="lightbox" id="lightbox">
+      <span class="close">&times;</span>
+      <img class="lightbox-img" src="" alt="" />
+      <div class="lightbox-controls">
+        <span class="prev">&#10094;</span>
+        <span class="next">&#10095;</span>
+      </div>
+    </div>
+
+    <script src="js/detalii.js"></script>
+  </body>
+</html>

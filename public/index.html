@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donez Eu</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <!-- ---------- Header ---------- -->
+    <header>
+      <div class="logo"><i class="fa fa-heart"></i> Donez Eu</div>
+
+      <nav class="nav-links">
+        <a href="/" class="active">Acasa</a>
+        <a href="/doneaza">Doneaza</a>
+        <a href="#campanii">Campanii Umanitare</a>
+        <a href="#help-autism">Help Autism</a>
+        <a href="#despre-noi">Despre Noi</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="user-social-container">
+        <div class="social-icons">
+          <a href="#"><i class="fa fa-facebook"></i></a>
+          <a href="#"><i class="fa fa-twitter"></i></a>
+          <a href="#"><i class="fa fa-instagram"></i></a>
+        </div>
+
+        <div class="user-dropdown">
+          <span id="username">Marius G. <i class="fa fa-caret-down"></i></span>
+          <div class="dropdown" id="userDropdown">
+            <a href="#">Login</a>
+            <a href="#">Signup</a>
+            <a href="#">Settings</a>
+            <a href="#">Profil</a>
+            <a href="#">Admin</a>
+            <a href="#">Logout</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ---------- Hero Section ---------- -->
+    <section class="hero" id="acasa">
+      <h1>Bine ai venit la Donez Eu</h1>
+      <p>O platforma pentru a oferi si primi ajutor in comunitatea ta.</p>
+      <button onclick="scrollToSection('doneaza')">Doneaza acum</button>
+    </section>
+
+    <!-- ---------- Doneaza Section ---------- -->
+    <section id="doneaza">
+      <h2>Doneaza</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://placehold.co/400x200" alt="Carte de donat" />
+          <h3>20 Romane de dragoste</h3>
+          <p>Ajuta pasionatii de lectura donand cartile tale nefolosite.</p>
+        </div>
+        <div class="card">
+          <img src="https://placehold.co/400x200" alt="Acuarele" />
+          <h3>1 Cutie acuarele</h3>
+          <p>Creativitatea copiilor merita sustinere!</p>
+        </div>
+        <div class="card">
+          <img src="https://placehold.co/400x200" alt="Scaune" />
+          <h3>5 Scaune</h3>
+          <p>Mobilier pentru cei care au nevoie de sprijin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- Campanii Umanitare Section ---------- -->
+    <section id="campanii">
+      <h2>Campanii Umanitare</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://placehold.co/400x200" alt="Campanie 1" />
+          <h3>Campania Sustinere Copii</h3>
+          <p>Oferim rechizite si haine pentru copiii din medii defavorizate.</p>
+        </div>
+        <div class="card">
+          <img src="https://placehold.co/400x200" alt="Campanie 2" />
+          <h3>Campania Hrana pentru Animale</h3>
+          <p>
+            Sprijinim adaposturile locale cu hrana si medicamente pentru
+            animale.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- Help Autism Section ---------- -->
+    <section id="help-autism">
+      <h2>Help Autism</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://placehold.co/400x200" alt="Autism" />
+          <h3>Programe Educative</h3>
+          <p>Oferim cursuri si materiale pentru copiii cu autism.</p>
+        </div>
+        <div class="card">
+          <img src="https://placehold.co/400x200" alt="Support" />
+          <h3>Sprijin Parinti</h3>
+          <p>Consiliere si grupuri de suport pentru parinti.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- Despre Noi Section ---------- -->
+    <section id="despre-noi">
+      <h2>Despre Noi</h2>
+      <p style="text-align: center; max-width: 800px; margin: auto">
+        Donez Eu este o platforma dedicata comunitatii, unde fiecare poate oferi
+        sau primi ajutor. Credem in puterea solidaritatii si implicarii directe
+        in comunitatea locala.
+      </p>
+    </section>
+
+    <!-- ---------- Contact Section ---------- -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <form class="contact-form">
+        <input type="text" placeholder="Nume" required />
+        <input type="email" placeholder="Email" required />
+        <textarea placeholder="Mesaj" rows="5" required></textarea>
+        <button type="submit" class="btn">Trimite</button>
+      </form>
+    </section>
+
+    <!-- ---------- Back to top button ---------- -->
+    <button class="back-to-top" id="backToTop">
+      <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
