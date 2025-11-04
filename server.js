@@ -11,7 +11,7 @@ const __dirname = path.dirname(__filename);
 app.use(express.json());
 
 // Serve static files din folderul public
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(path.join(__dirname, "docs")));
 
 // MongoDB (rămâne neschimbat)
 const uri =
@@ -25,12 +25,12 @@ mongoose
 
 // Default route pentru index.html
 app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "public", "index.html"));
+  res.sendFile(path.join(__dirname, "docs", "index.html"));
 });
 
 // Serve doneaza.html direct
 app.get("/doneaza", (req, res) => {
-  res.sendFile(path.join(__dirname, "public", "doneaza.html"));
+  res.sendFile(path.join(__dirname, "docs", "doneaza.html"));
 });
 
 const PORT = 3000;
